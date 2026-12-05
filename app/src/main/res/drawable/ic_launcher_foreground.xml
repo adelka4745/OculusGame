@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Голова и уши Скэри Бабуни (Scary Baboon Silhouette) -->
+    <!-- Левое ухо -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M32,45 C24,40 22,55 30,60 Z" />
+
+    <!-- Правое ухо -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M76,45 C84,40 86,55 78,60 Z" />
+
+    <!-- Череп и морда обезьяны -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M54,28 C38,28 34,42 34,58 C34,74 42,82 54,82 C66,82 74,74 74,58 C74,42 70,28 54,28 Z" />
+
+    <!-- Овал лица (Мордочка) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M54,42 C44,42 40,52 40,64 C40,74 46,78 54,78 C62,78 68,74 68,64 C68,52 64,42 54,42 Z" />
+
+    <!-- Светящиеся красные/желтые глаза Дейзи -->
+    <!-- Левый глаз -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M44,52 A4,4 0 1,1 44,52.01 Z" />
+    <path
+        android:fillColor="#FF1744"
+        android:pathData="M44,52 A2,2 0 1,1 44,52.01 Z" />
+
+    <!-- Правый глаз -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M64,52 A4,4 0 1,1 64,52.01 Z" />
+    <path
+        android:fillColor="#FF1744"
+        android:pathData="M64,52 A2,2 0 1,1 64,52.01 Z" />
+
+    <!-- Жуткая улыбка Scary Baboon со спыками -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44,68 Q54,76 64,68"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FF1744"
+        android:strokeLineCap="round" />
+
+    <!-- Зубы/Клыки -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,68 L50,71 L52,68 Z M56,69 L58,72 L60,69 Z" />
+
+    <!-- Руки обезьяны Gorilla Tag внизу -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M20,80 C20,70 30,75 35,84 C28,90 20,88 20,80 Z" />
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M88,80 C88,70 78,75 73,84 C80,90 88,88 88,80 Z" />
+</vector>
